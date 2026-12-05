@@ -1,0 +1,98 @@
+@import 'tailwindcss';
+
+@theme {
+  /* Overrides Tailwind's default font so Merriweather applies everywhere automatically */
+  --font-sans: 'Merriweather', Georgia, serif;
+  --font-serif: 'Merriweather', Georgia, serif;
+}
+
+@layer base {
+  @page {
+    size: A4;
+    margin: 0.5in 0.5in 0.5in 0.5in;
+  }
+
+  @media print {
+    html,
+    body {
+      width: 210mm;
+      height: 297mm;
+      margin: 0;
+      padding: 0;
+      /* Forces browsers to print background colors, badges, and borders */
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+  }
+
+  html {
+    font-size: 10px;
+  }
+
+  a {
+    @apply text-inherit underline;
+  }
+
+  ul {
+    @apply list-[square] pl-6;
+  }
+
+  dl {
+    @apply relative;
+  }
+
+  section {
+    @apply mt-2 mb-0 break-inside-avoid border-b-2 border-[#2056AE] px-[1.2rem] pb-2;
+  }
+  section h1 {
+    @apply text-[1.6rem] font-extrabold text-[#82b9de];
+    font-variant: small-caps;
+  }
+  section > dl > dt {
+    @apply mt-2 block w-full text-left text-[1.2rem] text-[#2056AE];
+  }
+
+  section > dl > dd {
+    @apply mb-[0.2rem] block w-full pl-[1.2rem];
+  }
+
+  tbody td {
+    @apply text-center;
+  }
+  tbody td:first-child {
+    @apply text-left;
+  }
+
+  tfoot {
+    @apply text-[0.8rem];
+  }
+
+  /* Note: Tailwind's Preflight already sets strong to font-bold and em to italic, 
+     so you can safely omit these two unless you are overriding another reset. */
+  strong {
+    @apply font-bold;
+  }
+
+  em {
+    @apply italic;
+  }
+}
+
+@layer components {
+  ul.list-inline {
+    /* Resets the base ul padding and square bullets */
+    @apply list-none pl-0;
+  }
+
+  ul.list-inline > li {
+    @apply inline whitespace-nowrap;
+  }
+
+  ul.list-inline > li::after {
+    content: ' - ';
+  }
+
+  ul.list-inline > li:last-child::after {
+    content: none;
+  }
+}
