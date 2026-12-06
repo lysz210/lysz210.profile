@@ -31,7 +31,6 @@ jobs:
       - name: Lint and Build
         env:
           PUBLIC_BASE_PATH: ${{ vars.MF_REMOTES_PATH_PREFIX }}/${{ env.REMOTE_NAME }}/
-          WEBSITE_BASE_URL: ${{ vars.WEBSITE_BASE_URL }}
         run: |
           pnpm run lint
           pnpm run build
