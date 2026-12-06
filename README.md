@@ -1,11 +1,15 @@
-# Lysz210 custom data
+# Lysz210 Custom Data
 
-This project contains all public personal information.
+Public personal information, localization data, and CV assets exposed as a micro-frontend remote module.
 
-## Data structure
+## Architecture & Deployment
 
-All data are stored in yaml and uploaded into gh-graph
+* **Format:** TypeScript I18n modules compatible with `vue-i18n`
+* **Bundling:** Rsbuild with Module Federation
+* **Hosting:** Deployed to AWS S3 as a remote entry
 
-## pdf
+## Exposed Assets
 
-For every languages will be generate a pdf uploaded into gh-graph
+* **Localization Data:** Translated personal data structured for `vue-i18n`.
+* **CV PDFs:** Pre-compiled resume PDFs generated per supported language.
+* **Icons:** Social media icons bundled from Font Awesome (`@fortawesome`).
