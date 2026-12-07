@@ -31,13 +31,6 @@ const socials: Array<SocialItem> = [
     url: 'https://twitter.com/lysz210',
   },
   {
-    name: 'Bitbucket',
-    username: 'Lysz210',
-    icon: 'fab fa-bitbucket',
-    color: '#205081',
-    url: 'https://bitbucket.org/lysz210/',
-  },
-  {
     name: 'Facebook',
     username: 'Lysz210',
     icon: 'fab fa-facebook-f',
