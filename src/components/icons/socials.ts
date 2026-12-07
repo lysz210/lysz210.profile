@@ -1,5 +1,4 @@
 import { defineComponent, h, type Component, type PropType } from 'vue';
-import { cn } from 'cn';
 import {
   faLinkedinIn,
   faGithubAlt,
@@ -41,7 +40,7 @@ const createSocialIcon = (name: string, iconDef: IconDefinition) => {
             viewBox: `0 0 ${width} ${height}`,
             fill: props.color,
             'aria-hidden': 'true',
-            class: cn('inline-block shrink-0', props.class),
+            class: props.class,
           },
           [h('path', { d })],
         );
