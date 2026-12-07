@@ -3,7 +3,6 @@ import {
   faLinkedinIn,
   faGithubAlt,
   faTwitter,
-  faBitbucket,
   faFacebookF,
   type IconDefinition,
 } from '@fortawesome/free-brands-svg-icons';
@@ -12,7 +11,6 @@ export const SOCIALS_ICON_KEY = [
   'fab fa-linkedin-in',
   'fab fa-github-alt',
   'fab fa-twitter',
-  'fab fa-bitbucket',
   'fab fa-facebook-f',
 ] as const;
 
@@ -51,14 +49,12 @@ const createSocialIcon = (name: string, iconDef: IconDefinition) => {
 export const LinkedInIn = createSocialIcon('LinkedInIn', faLinkedinIn);
 export const GitHubAlt = createSocialIcon('GitHubAlt', faGithubAlt);
 export const Twitter = createSocialIcon('Twitter', faTwitter);
-export const Bitbucket = createSocialIcon('Bitbucket', faBitbucket);
 export const FacebookF = createSocialIcon('FacebookF', faFacebookF);
 
 const socialRegistry: Record<SocialIconKey, Component> = {
   'fab fa-linkedin-in': LinkedInIn,
   'fab fa-github-alt': GitHubAlt,
   'fab fa-twitter': Twitter,
-  'fab fa-bitbucket': Bitbucket,
   'fab fa-facebook-f': FacebookF,
 };
 
